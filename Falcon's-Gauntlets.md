@@ -23,4 +23,4 @@ These are the 4 Combat abilities that can be activated by the Weapon Gauntlet.
 
 * **Machine Gun**: Fires Small-Caliber Bullets directly ahead of you at a rate of 4 rounds per second, which can damage entities.
 
-When wearing both gauntlets at once, you can use the gauntlet in the off-hand instead of the one in the main-hand by pressing the "Sneak" key while right-clicking.
+When wearing both gauntlets at once, you can use the gauntlet in the off-hand instead of the one in the main-hand by pressing the "Sneak" key while right-clicking. Keep in mind that this conflicts with trying to stop flying using the "Sneak" key, so switch one of your held items to another briefly to use the "Sneak" key to stop flying instead.
