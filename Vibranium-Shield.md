@@ -2,7 +2,7 @@ The Vibranium Shield is a circular metal shield well-known for being carried by 
 
 Being made out of Vibranium, an extremely strong and vibration-absorbent metal found in Wakanda, it is nearly indestructible and absorbs kinetic energy on impact. Due to this nature, it makes for a powerful projectile weapon in addition to being a highly effective defensive tool.
 
-You can also run while blocking with a Vibranium Shield. Running into an entity while shield-running will cause you to deal damage and knockback based on how fast you are moving. You can also fly into an entity while blocking with the shield, which will deal significantly more damage and knockback because of how fast you are moving.
+You can also run while blocking with a Vibranium Shield. Running into an entity while shield-running will cause you to deal damage and knockback to them based on how fast you are moving. You can also fly into an entity while blocking with the shield, which will deal significantly more damage and knockback because of how fast you are moving.
 
 There are two ways to throw a Vibranium Shield:
 * **Boomerang Throw**: Causes the shield to return back exactly to where it was thrown from, without losing momentum. Makes for an easy catch.
