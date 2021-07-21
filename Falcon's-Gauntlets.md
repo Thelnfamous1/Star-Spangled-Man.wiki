@@ -4,7 +4,7 @@ There is the "Control Gauntlet", which allows you to open up the Falcon Ability 
 
 There is also the "Weapon Gauntlet", which activates your selected 'Combat' ability.
 
-There are 4 types of abilities:
+There are 4 types of abilities you can manage via the Falcon Ability selection menu:
 * **Flight**: The ability that gets activated by your "Flight Ability" keybinding.
 
 * **Combat**: The ability that gets activated by using your Weapon Gauntlet.
