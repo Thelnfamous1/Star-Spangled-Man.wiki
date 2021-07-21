@@ -1,4 +1,4 @@
-The EXO-7 FALCON is a winged jetpack worn by Sam Wilson (formerly "Falcon", now "Captain America") in the Marvel Cinematic Universe.
+The EXO-7 FALCON is a winged jetpack worn by Sam Wilson in the Marvel Cinematic Universe.
 
 It is highly advanced and has many capabilities in regard to flight. Code-wise, it inherits from the Elytra, so expect normal Elytra mechanics for the most part. 
 
