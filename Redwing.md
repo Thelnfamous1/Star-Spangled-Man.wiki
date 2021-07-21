@@ -1,6 +1,6 @@
 Redwing is a bird-like drone used by Sam Wilson in the Marvel Cinematic Universe.
 
-There are 4 types of Drone abilities which affect Redwing:
+There are 4 types of Drone abilities which affect Redwing that can be activated via your "Drone Ability" keybinding:
 * **Deploy Redwing**: Deploys Redwing out of your EXO-7 FALCON.
 (Note: You can only have 1 Redwing drone deployed at a time.)
 
