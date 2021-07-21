@@ -4,11 +4,11 @@ It is highly advanced and has many capabilities in regard to flight. Code-wise, 
 
 To start flying, press the 'Jump' key while airborne (having just jumped off the ground counts).
 
-To boost your flight, hold the 'Sprint' key. Boosting is equivalent to being constantly propelled by a Firework Rocket.
+To boost your flight, press and hold the 'Sprint' key. Boosting is equivalent to being constantly propelled by a Firework Rocket.
 
-To stop flying, holding the 'Sneak" key.
+To stop flying, press the 'Sneak" key.
 
-To strafe left or right, press the 'Move Left' or 'Move Right' key.
+To strafe left or right, press and hold the 'Move Left' or 'Move Right' key.
 
 To toggle flight (activate/deactivate your wings), press the 'Toggle Flight' key. If you do this while flying, you will dive downwards in the flying pose.
 
