@@ -7,7 +7,7 @@ There are 4 types of HUD abilities:
 
 * **Infrared**: Allows the wearer to see all nearby entities, with a red "infrared" overlay that allows them to be seen through blocks.
 
-* **Zoom**: Allows the wearer to zoom in to see far away objects.
+* **Zoom**: Allows the wearer to zoom in to see far-away objects.
 
 * **Combat Tracker**: Allows the wearer to keep track of both their last attacked entity and the entity that last attacked them, with an orange overlay that allows them to be seen through blocks.
 
