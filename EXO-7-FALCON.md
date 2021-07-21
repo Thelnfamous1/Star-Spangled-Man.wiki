@@ -19,6 +19,6 @@ The EXO-7 Falcon has 4 Flight Abilities:
 
 * **Deploy Flares**: Deploys a yellow Firework Rocket that flies in the opposite direction you are facing and explodes after a few seconds. Mostly for show, but because it is a Firework Rocket, it can damage anything near the explosion point (including you if you're too close to it).
 
-* **Roll**: Causes you to perform an 'Aileron Roll' maneuever while flying. If you press the 'Move Left' or 'Move Right' keys while actively spinning, you will perform a 'Barrel Roll' maneuver in that direction and your momentum will be reduced as well.
+* **Roll**: Causes you to perform an 'Aileron Roll' maneuever while flying. If you press the 'Move Left' or 'Move Right' keys while actively rolling, you will perform a 'Barrel Roll' maneuver in that direction and your momentum will be reduced as well.
 
 * **Flip**: Causes you to spin vertically while flying, reducing your momentum drastically. Mostly for show, but I've made it so that if you throw a Vibranium Shield while flipping, the thrown shield will have extra momentum.
